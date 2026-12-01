@@ -180,59 +180,6 @@ The project includes a web application that makes the trained classifier accessi
 | `reports/figures/`                        | Project analysis and visualization figures     |
 | `src/`                                    | Supporting project source code                 |
 
-## 💻 Run Locally
-
-Follow these steps to run the project on your computer.
-
-### Prerequisites
-
-* Python 3.11 recommended for the current deployment configuration.
-* Git.
-* A terminal or command prompt.
-
-### 1. Clone the repository
-
-```bash
-git clone [https://github.com/ShreyaChaubey5/Predictive-maintenance]
-```
-
-
-### 2. Create a virtual environment
-
-**Windows:**
-
-```bash
-py -3.11 -m venv .venv
-.venv\Scripts\activate
-```
-
-**macOS/Linux:**
-
-```bash
-python3.11 -m venv .venv
-source .venv/bin/activate
-```
-
-### 3. Install dependencies
-
-```bash
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
-```
-
-### 4. Launch the application
-
-```bash
-python -m streamlit run app.py
-```
-
-Streamlit will display a local address, usually:
-
-```text
-http://localhost:8501
-```
-
-Open the address in your browser to interact with the application.
 
 > **Compatibility note:** The project uses a serialized Scikit-learn model. When loading saved models, use a compatible environment and dependency versions. The current `requirements.txt` is the source of truth for the project's dependencies.
 
