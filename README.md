@@ -193,16 +193,11 @@ Follow these steps to run the project on your computer.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Shifa2510/Predictive-maintenance-ml.git
+git clone [https://github.com/ShreyaChaubey5/Predictive-maintenance]
 ```
 
-### 2. Navigate to the project directory
 
-```bash
-cd Predictive-maintenance-ml
-```
-
-### 3. Create a virtual environment
+### 2. Create a virtual environment
 
 **Windows:**
 
@@ -218,14 +213,14 @@ python3.11 -m venv .venv
 source .venv/bin/activate
 ```
 
-### 4. Install dependencies
+### 3. Install dependencies
 
 ```bash
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
-### 5. Launch the application
+### 4. Launch the application
 
 ```bash
 python -m streamlit run app.py
