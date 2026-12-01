@@ -1,0 +1,26 @@
+# Data processing
+
+pandas
+numpy
+
+# Data visualization
+
+matplotlib
+seaborn
+
+# Machine learning - match the model's original version
+
+scikit-learn==1.6.1
+
+# Model persistence
+
+joblib
+
+# Interactive web application
+
+streamlit
+
+# Jupyter Notebook support
+
+jupyter
+ipykernel
