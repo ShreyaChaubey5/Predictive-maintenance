@@ -4,17 +4,6 @@
 
 An end-to-end machine learning project that predicts potential industrial machine failures using operational sensor data. Built with Python and Scikit-learn, this project combines data exploration, classification, model evaluation, feature importance analysis, and an interactive Streamlit application.
 
-<p align="center">
-  <a href="https://predictive-maintenance-ml-shifa.streamlit.app/">
-    <img src="https://img.shields.io/badge/🚀_Live_Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo">
-  </a>
-  <a href="https://github.com/Shifa2510/Predictive-maintenance-ml">
-    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository">
-  </a>
-</p>
-
----
-
 ## 📌 Project Overview
 
 Unexpected equipment failures can interrupt manufacturing operations, increase maintenance costs, and reduce productivity.
