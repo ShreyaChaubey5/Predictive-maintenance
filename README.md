@@ -33,16 +33,6 @@ This project develops a binary classification model that analyzes machine operat
 * Analyze feature importance to understand influential operating parameters.
 * Deploy an interactive application for machine failure predictions.
 
-## 🚀 Live Application
-
-**Try the deployed application:**
-
-### [Open Predictive Maintenance ML →](https://predictive-maintenance-ml-shifa.streamlit.app/)
-
-The Streamlit application allows users to enter machine operating parameters and obtain a model prediction.
-
-> **Note:** The application may take a short time to load after a period of inactivity because the hosted service can go to sleep.
-
 ## 🧠 How It Works
 
 The project follows a machine learning workflow:
@@ -188,32 +178,6 @@ The project includes a web application that makes the trained classifier accessi
 * View the resulting machine failure classification.
 * Interact with the trained model without manually running a notebook.
 
-**Live demo:** [Predictive Maintenance ML](https://predictive-maintenance-ml-shifa.streamlit.app/)
-
-## 📁 Repository Structure
-
-```text
-Predictive-maintenance-ml/
-│
-├── app.py
-├── requirements.txt
-├── README.md
-├── .gitignore
-│
-├── notebooks/
-│   ├── 01_data_understanding.ipynb
-│   ├── 02_exploratory_analysis.ipynb
-│   └── 03_model_training.ipynb
-│
-├── models/
-│   └── random_forest_model.joblib
-│
-├── reports/
-│   └── figures/
-│
-└── src/
-```
-
 ### Main Components
 
 | Component                                 | Purpose                                        |
@@ -334,24 +298,6 @@ This project demonstrates practical work in:
 * Interactive application development with Streamlit.
 * Git and GitHub.
 * Cloud application deployment.
-
-## 👩‍💻 Author
-
-**Shifa K**
-
-B.E. Computer Science and Engineering student
-Al Ameen Engineering College
-
-* GitHub: [@Shifa2510](https://github.com/Shifa2510)
-* Project repository: [Predictive-maintenance-ml](https://github.com/Shifa2510/Predictive-maintenance-ml)
-* Live application: [Streamlit Demo](https://predictive-maintenance-ml-shifa.streamlit.app/)
-
-## 📚 References
-
-1. [AI4I 2020 Predictive Maintenance Dataset — UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset)
-2. [Scikit-learn Documentation](https://scikit-learn.org/stable/)
-3. [Streamlit Documentation](https://docs.streamlit.io/)
-
 ---
 
 <p align="center">
